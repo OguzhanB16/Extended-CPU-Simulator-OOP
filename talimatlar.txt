@@ -1,0 +1,7 @@
+MOV #0, 50        ; 
+MOV #1, 150       ; 
+MOV R1, #0        ; 
+ADD R1, #1        ; 
+MOV #10, R1       ;
+PRN #10           ; 
+HLT               ; 
